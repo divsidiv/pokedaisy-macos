@@ -2,7 +2,6 @@
 
 <img src="https://pokedaisy.com/og.png" alt="PokeDaisy: Game Boy, Game Boy Color, GBA and DS player with a live companion, on two screens or one, for Pokemon games and ROM hacks, free and open source" width="100%">
 
-<h3>This fork adds a macOS build.** See [MACOS.md](MACOS.md) for what works, what doesn't yet, and how to build it.</h3>
 
 <h3>Pokémon, played better. Game Boy to DS, with a live companion, a widescreen overworld, a HUD and quick menu, and every chore one button away.</h3>
 
