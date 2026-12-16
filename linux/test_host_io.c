@@ -1,3 +1,4 @@
+#define _DARWIN_C_SOURCE
 /* Fault injection around upstream's real VFile fallback; no game data. */
 #include "host_io.h"
 #include <assert.h>
